@@ -17,6 +17,8 @@ from shorts_creator.settings.settings import parse_args, AppSettings
 from shorts_creator.youtube.youtube import YouTubeService
 
 
+import utils.transport
+import utils.session
 log = logging.getLogger(__name__)
 
 

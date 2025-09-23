@@ -9,6 +9,7 @@ wheels/
 # Virtual environments
 .venv
 data/
-.env
 .DS_Store
 shorts-creator/
+config.bat
+node_modules
